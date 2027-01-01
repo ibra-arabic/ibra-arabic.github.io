@@ -1,0 +1,27 @@
+{
+  "site_title": "إبرة | IBRA للتعريب والدبلجة",
+  "app_version": "1.0.0",
+  "app_download_url": "#",
+  "games": [
+    {
+      "id": "indigo-park",
+      "title": "Indigo Park: Chapter 1",
+      "type": "تعريب",
+      "version": "v1.0",
+      "size": "45 MB",
+      "status": "تجريبي",
+      "notes": "تعريب كامل للقوائم والحوارات مع ضبط اتجاه النصوص.",
+      "download_url": "#"
+    },
+    {
+      "id": "sample-dub",
+      "title": "مشروع دبلجة تجريبي (V5)",
+      "type": "دبلجة",
+      "version": "v1.0",
+      "size": "3.8 GB",
+      "status": "قريباً",
+      "notes": "دبلجة عربية مع مشغل إبرة V5 للتبديل السريع.",
+      "download_url": "#"
+    }
+  ]
+}
